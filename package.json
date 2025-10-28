@@ -1,8 +1,8 @@
 {
-  "name": "brasil-api-mcp-server",
+  "name": "@iflow-mcp/brasil-api-mcp-server",
   "version": "0.1.0",
   "description": "A Model Context Protocol (MCP) server that provides tools to query BrasilAPI across different clients and LLMs.",
-  "private": true,
+
   "type": "module",
   "bin": {
     "brasil-api-mcp-server": "./build/index.js"
